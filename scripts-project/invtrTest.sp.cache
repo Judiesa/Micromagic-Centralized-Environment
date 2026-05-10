@@ -1,0 +1,9 @@
+set NETLIST_CACHE(invtrTest,cells) {{icon pulse {}} {icon capacitor {}} {schematic invtr} {icon dc_supply {}}}
+set netlist_props spice
+set netlist_level 1000
+set NETLIST_CACHE(invtrTest,level) main
+set NETLIST_CACHE(invtrTest,globals) {gnd vdd}
+set NETLIST_CACHE(invtrTest,version) MMI_SUE4.4.0
+set NETLIST_CACHE(invtrTest) {{* start main CELL invtrTest} {* .SUBCKT invtrTest  } {VVDC Vdd GND DC 3.3V } {C_1 GND out 25fF } {VVpulse in GND pulse 0V 3.3V 3ns 100ps 100ps 5ns 12ns } {Xinvtr in out invtr } {* .ENDS	$ invtrTest} {}}
+set NETLIST_CACHE(invtrTest,names) {{610 370 {0 VVpulse}} {1190 280 {0 GND}} {420 170 {1 Vdd}} {880 280 {0 Xinvtr}} {1160 280 {0 C_1}} {420 390 {0 GND}} {420 320 {0 Vdd}} {980 280 {1 out} {2 out}} {870 570 {1 GND}} {610 410 {0 GND}} {610 330 {0 in}} {750 280 {1 in} {2 in}} {1130 280 {0 out}} {420 360 {0 VVDC}}}
+set NETLIST_CACHE(invtrTest,wires) {{420 170 420 320 Vdd} {420 390 420 510 GND} {610 410 610 510 GND} {420 510 610 510 GND} {610 280 610 330 in} {1190 280 1230 280 GND} {1230 280 1230 510 GND} {870 510 870 570 GND} {870 510 1230 510 GND} {610 510 870 510 GND} {610 280 750 280 in} {980 280 1130 280 out}}

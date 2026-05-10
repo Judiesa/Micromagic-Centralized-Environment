@@ -1,0 +1,11 @@
+94 nplus_n2280_n5130# -228 -513 nplus;
+94 nplus_n5480_2510# -548 251 nplus;
+94 pplus_n5750_n5070# -575 -507 pplus;
+94 pplus_n2450_2490# -245 249 pplus;
+94 active_n5110_n3840# -511 -384 pdif;
+94 Outp 79 -350 ndif;
+94 Inp -754 -20 poly;
+94 active_n4730_4120# -473 412 ndif;
+94 nw_n2930_1620# -293 162 nw;
+94 GND! 0 0 space;
+94 Vdd! 0 0 space;

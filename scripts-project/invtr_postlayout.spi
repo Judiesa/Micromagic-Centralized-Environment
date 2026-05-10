@@ -1,0 +1,12 @@
+* ======================================================
+* Post-Layout Subcircuit for 'invtr' (Corrected Version)
+* ======================================================
+.SUBCKT invtr Inp Outp Vdd Gnd
+    * Main transistors from schematic
+    M_1 Outp Inp Vdd Vdd P W=1.2u L=600n
+    M_2 Outp Inp Gnd Gnd N W=900n L=600n
+
+    * Main parasitic capacitances from layout (Corrected Names)
+    Coutgnd Outp Gnd 3fF
+    Cingnd Inp Gnd 5fF
+.ENDS invtr

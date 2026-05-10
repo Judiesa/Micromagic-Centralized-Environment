@@ -1,0 +1,6 @@
+; Dictionary file for matching names in
+; invtr_lay.sim and ./invtr.sim
+= active_n5110_n3840# GND
+= Outp Outp
+= Inp Inp
+= active_n4730_4120# Vdd

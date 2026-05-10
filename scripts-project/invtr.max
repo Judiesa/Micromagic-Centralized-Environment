@@ -1,0 +1,101 @@
+# WARNING:
+#
+# The .max file format continues to evolve.
+#
+# Micro Magic recommends you do not write or parse .max files directly.
+# Instead use the Max API (e.g. 'db_search' and 'db_paint' commands).
+# The API is also easier to interface to.  See 'Text Commands' under
+# the Max 'Help' menu for full documentation on the API.
+
+max 3
+tech mmi25
+resolution 0.001
+
+
+DEF #via!-type!ct_poly!-_version!360385828 "via (S)" "ct_poly"
+
+SECTION RECTS {
+layer poly
+-290 -290 290 290
+layer ct
+-150 -150 150 150
+layer m1
+-240 -240 240 240
+} SECTION RECTS
+
+
+DEF
+
+SECTION VERSIONS {
+vMAIN 1754224421 27
+vDRC 1754224421 27
+vBBOX 1754224421 22
+} SECTION VERSIONS
+
+SECTION RECTS {
+layer nw
+-2930 1620 5070 8310
+layer ndif
+-4730 4120 -3530 5330
+-1010 -3500 190 -2600
+790 -3500 1990 -2600
+layer pdif
+-1020 4100 190 5300
+790 4100 1990 5300
+-5110 -3840 -2900 -2400
+layer poly
+190 5300 790 5850
+190 3540 790 4100
+380 210 620 3540
+-7410 -30 620 210
+380 -1770 620 -30
+190 -2600 790 -1770
+190 -4270 790 -3500
+layer pplus
+-2450 2490 3440 6770
+-5750 -5070 -2380 -1010
+layer nplus
+-5480 2510 -2550 6780
+-2280 -5130 3130 -950
+layer ct
+-4450 4420 -3850 5020
+-730 4400 -130 5000
+1090 4400 1690 5000
+-4330 -3430 -3730 -2830
+-710 -3360 -110 -2760
+1070 -3340 1670 -2740
+layer m1
+-7640 7720 8510 10690
+-4310 5120 -3990 7720
+-4550 4330 -3740 5120
+-570 5100 -250 7720
+-820 4300 -40 5100
+1000 4310 1790 5100
+1230 240 1550 4310
+-13250 -100 -7090 220
+1230 -80 7420 240
+1230 -2650 1550 -80
+-4430 -3520 -3620 -2740
+-810 -3450 -20 -2670
+980 -3430 1760 -2650
+-4200 -5760 -3880 -3520
+-650 -5760 -330 -3450
+-5900 -7170 7840 -5760
+layer nfet
+190 -3500 790 -2600
+layer pfet
+190 4100 790 5300
+} SECTION RECTS
+
+SECTION LABELS {
+lab m1 4490 80 4490 80 0 5 Outp
+lab m1 -10170 60 -10170 60 0 4 Inp
+} SECTION LABELS
+
+SECTION INSTANCES {
+gcell 360385828 #via!-type!ct_poly
+bbox -290 -290 290 290
+uses {
+	_0 1 0 -7250 0 1 90
+}
+} SECTION INSTANCES

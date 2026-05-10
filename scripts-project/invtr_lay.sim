@@ -1,0 +1,7 @@
+| units: 1	tech: mmi25 	format: UCB
+p Inp active_n4730_4120# Outp 60 120 19 410
+n Inp active_n5110_n3840# Outp 60 90 19 -350
+C active_n5110_n3840# GND 7
+C Outp GND 4
+C Inp GND 5
+C active_n4730_4120# GND 10

@@ -1,0 +1,7 @@
+| units: 1.0  tech: sue  format: MIT
+A Inp input
+A Outp output
+| device pmos 820 280
+p Inp Vdd Outp 60 120
+| device nmos 820 460
+n Inp GND Outp 60 90

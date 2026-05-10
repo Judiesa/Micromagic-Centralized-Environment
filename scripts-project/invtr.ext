@@ -1,0 +1,16 @@
+timestamp 1754817467
+version 5.0
+tech mmi25
+scale 1000 1 1
+resistclasses 115 115 115 115 115 115
+node "nplus_n2280_n5130#" 0 0 -228 -513 nplus 0 0 0 0 0 0 0 0 0 0 0 0
+node "nplus_n5480_2510#" 0 0 -548 251 nplus 0 0 0 0 0 0 0 0 0 0 0 0
+node "pplus_n5750_n5070#" 0 0 -575 -507 pplus 0 0 0 0 0 0 0 0 0 0 0 0
+node "pplus_n2450_2490#" 0 0 -245 249 pplus 0 0 0 0 0 0 0 0 0 0 0 0
+node "active_n5110_n3840#" 2 6651 -511 -384 pdif 0 0 220774 444 0 0 0 0 0 0 0 0
+node "Outp" 5 3663 79 -350 ndif 0 0 53381 313 0 0 0 0 0 0 0 0
+node "Inp" 10 5499 -754 -20 poly 49984 369 20736 134 0 0 0 0 0 0 0 0
+node "active_n4730_4120#" 1 10465 -473 412 ndif 0 0 508998 538 0 0 0 0 0 0 0 0
+node "nw_n2930_1620#" 0 0 -293 162 nw 0 0 0 0 0 0 0 0 0 0 0 0
+fet nfet 19 -350 19 -350 5400 300 "GND!" "Inp" 120 0 "active_n5110_n3840#" 90 0 "Outp" 90 0
+fet pfet 19 410 19 410 7200 360 "Vdd!" "Inp" 120 0 "active_n4730_4120#" 120 0 "Outp" 120 0
